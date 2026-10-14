@@ -22,8 +22,11 @@ size, format and mip-map count, for example:
 1. Export it with **Textures ARC → PNG/TGA…** (writes `<BANK.ARC>\*.png|tga`, the same layout a mod uses) or
    **Unpack and decompile…**.
 2. Edit the PNG or TGA in any editor (GIMP, Paint.NET, Photoshop, Krita). Keep the alpha channel if there is one.
-3. Create a folder **named exactly like the bank** inside your mod and put **only the changed images** there:
+3. Create a folder **named exactly like the bank** inside your mod and put the changed images there:
    `mods\MyMod\16ANGELS_LOD0_GRA.ARC\16AngelsBodyDA.png`.
+   Sub-folders are fine, so you can copy the whole bank folder from *Unpack and decompile*
+   (`…\arc\16ANGELS_LOD0_GRA.ARC\textures\*.png`) into `mods\` as it is. Images you didn't change are detected and
+   left untouched, and `index.txt` / `entries\` are ignored.
 4. Click **Install / uninstall mods**.
 
 ## PNG, TGA or DDS?
