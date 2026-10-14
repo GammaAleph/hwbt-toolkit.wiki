@@ -29,12 +29,12 @@ size, format and mip-map count, for example:
 
 | You give | The toolkit stores |
 |---|---|
-| `.png` / `.tga` (also `.bmp`, `.jpg`) | compressed into the **original format** (DXT1/DXT3/DXT5/A4R4G4B4/…) with the **original mip count** *(next release; v1.0 stores uncompressed A8R8G8B8)* |
+| `.png` / `.tga` (also `.bmp`, `.jpg`) | compressed into the **original format** (DXT1/DXT3/DXT5/A4R4G4B4/…) with the **original mip count** |
 | `.dds` (legacy header, not DX10) | exactly as it is: format, mip-maps and all |
 
 Use DDS only if you want a *different* format. For example, DXT1 is half the size of DXT3 when you don't need alpha.
 
-### TGA textures *(next release)*
+### TGA textures
 
 Many textures were made from `.tga` files (their name in the bank ends with `.tga`). They are exported as **TGA**
 so you can work with the original format. Tick **Convert all textures to PNG** to get everything as PNG.

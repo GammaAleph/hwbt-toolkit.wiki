@@ -14,9 +14,9 @@ mods\
     TEXT0000.txt                <- English texts
   03_Sounds\
     16ANGELS_SND.HDR\
-      h3_4k_2.wav               <- engine sound              (next release)
+      h3_4k_2.wav               <- engine sound
     COMM.HDR\
-      321GO.ogg                 <- commentator "3, 2, 1, GO" (next release)
+      321GO.ogg                 <- commentator "3, 2, 1, GO"
   04_Music\
     TITLE.OGG                   <- menu music
   _disabled\                    <- ignored (starts with "_")
@@ -27,8 +27,8 @@ mods\
 | `NAME.EXT`, any file from the archive (`TITLE.OGG`, `CAR.ARC`, `…`) | the file is replaced as a whole |
 | `TEXTxxxx.txt` | compiled into `TEXTxxxx.LDA`, see [Texts](Texts) |
 | folder `NAME.ARC\` with `.png` / `.tga` / `.dds` | the textures are put into the original bank, see [Textures](Textures) |
-| folder `NAME.HDR\` with `.wav` | the sound bank is rebuilt **(next release)** |
-| folder `NAME.HDR\` with `.ogg` | the speech bank is rebuilt **(next release)** |
+| folder `NAME.HDR\` with `.wav` | the sound bank is rebuilt |
+| folder `NAME.HDR\` with `.ogg` | the speech bank is rebuilt |
 
 **Always use the names that [Unpack and Decompile](Unpack-and-Decompile) produces.** A file whose name the game
 doesn't know is skipped, with a message in the log.

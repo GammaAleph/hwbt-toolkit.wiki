@@ -2,7 +2,7 @@
 
 **Unpack archive…** extracts the 2,141 files of the game archive as they are.
 
-**Unpack & decompile…** *(next release)* also unpacks what is inside those files into readable formats. This
+**Unpack & decompile…** also unpacks what is inside those files into readable formats. This
 needs about 1 GB per data folder (`Data` and `lData`) and takes a few minutes.
 
 ```
@@ -24,8 +24,8 @@ needs about 1 GB per data folder (`Data` and `lData`) and takes a few minutes.
 |---|---|
 | `textures\*.png` / `*.tga` | ✅ via `mods\X\BANK.ARC\` |
 | `texts\*.txt` | ✅ via `mods\X\TEXTxxxx.txt` |
-| `sounds\BANK\*.wav` | ✅ via `mods\X\BANK.HDR\` *(next release)* |
-| `speech\BANK\*.ogg` | ✅ via `mods\X\BANK.HDR\` *(next release)* |
+| `sounds\BANK\*.wav` | ✅ via `mods\X\BANK.HDR\` |
+| `speech\BANK\*.ogg` | ✅ via `mods\X\BANK.HDR\` |
 | `entries\*.bin` | ❌ for research only. Replace the whole `.ARC` if you edited one with a hex editor |
 | `files\*` | ✅ any file can be replaced as a whole |
 

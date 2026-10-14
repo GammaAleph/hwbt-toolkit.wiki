@@ -12,7 +12,7 @@ A quick list of what is safe, what is risky, and what will break the game.
 * **Keep the number of lines** in `TEXTxxxx.txt` files, and keep the codes `#s1`, `#*1`, … in the strings.
 * **Keep texture proportions** (a 1024×512 texture can become 2048×1024, but not 1024×1024).
 * **Save edited textures as PNG or TGA.** The toolkit compresses them back into the original format with the
-  original number of mip-maps *(next release; v1.0 stores PNG uncompressed)*.
+  original number of mip-maps.
 * **Test one change at a time**: one car, one sound, one text. Then combine.
 * **Use "Restore original"** before you uninstall or update the game, and before you install other tools that
   modify `Data\`.

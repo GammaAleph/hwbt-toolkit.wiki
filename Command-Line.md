@@ -12,8 +12,8 @@ every command.
 | `hwbt info <Data>` | archive summary |
 | `hwbt list <Data>` | list all files |
 | `hwbt unpack <Data> <out> [mask]` | extract files (mask: `*.OGG`, `TEXT00*.LDA`…) |
-| `hwbt unpack-all <Data> <out> [--dds] [--png]` | unpack + decompile everything *(next release)* |
-| `hwbt decompile <unpacked> <out> [--dds] [--png]` | decompile an unpacked folder *(next release)* |
+| `hwbt unpack-all <Data> <out> [--dds] [--png]` | unpack + decompile everything |
+| `hwbt decompile <unpacked> <out> [--dds] [--png]` | decompile an unpacked folder |
 | `hwbt pack <Data> <modDir> <out>` | build a **new** `CDFILES.DAT` + `ARCHIVE0.AR` with a mod |
 | `hwbt patch <Data> <modDir> [modDir2…]` | patch in place (with backup; re-running re-applies) |
 | `hwbt restore <Data>` | restore the original (keeps the backup) |
@@ -36,7 +36,7 @@ every command.
 | `hwbt tex-export <file.ARC or folder> <out> [image\|png\|dds]` | export textures (`image` keeps `.tga`/`.png` as originally named) |
 | `hwbt tex-import <file.ARC> <imgDir> [out.ARC]` | import `.png`/`.tga`/`.dds` |
 
-## Sounds *(next release)*
+## Sounds
 
 | Command | Description |
 |---|---|

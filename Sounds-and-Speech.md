@@ -5,8 +5,8 @@ The game has three kinds of audio:
 | Kind | Files | How to mod |
 |---|---|---|
 | **Music** | `TITLE.OGG`, `ZONE1.OGG` … `ZONE4R.OGG` | put a new `.OGG` with the same name into the mod |
-| **Sound effects** (engines, impacts, menus) | `NAME.HDR` + `NAME.RAW` | folder `NAME.HDR\` with `.wav` files **(next release)** |
-| **Commentator speech** | `COMM*.HDR` + `COMM*.SPD` | folder `COMM.HDR\` with `.ogg` files **(next release)** |
+| **Sound effects** (engines, impacts, menus) | `NAME.HDR` + `NAME.RAW` | folder `NAME.HDR\` with `.wav` files |
+| **Commentator speech** | `COMM*.HDR` + `COMM*.SPD` | folder `COMM.HDR\` with `.ogg` files |
 
 ## Music
 
@@ -20,7 +20,7 @@ Run `hwbt list <Data> | findstr OGG` to see all 25 tracks.
 
 Install the community patch V1/V2 as well: the retail game doesn't play some music correctly.
 
-## Sound effects *(next release)*
+## Sound effects
 
 [Unpack and Decompile](Unpack-and-Decompile) writes each bank to `decompiled\sounds\BANK\*.wav`. For example,
 `16ANGELS_SND` holds the engine sounds of the car *16 Angels*:
@@ -44,7 +44,7 @@ From the command line you can also build a brand-new bank:
 hwbt make-soundbank <folder with .wav> MYBANK.HDR [template.HDR]
 ```
 
-## Commentator speech *(next release)*
+## Commentator speech
 
 `COMM.HDR/.SPD` (English), `COMM_FRENCH`, `COMM_GERMAN` and `COMM_ITALIAN` hold the commentator. There are 59
 phrases with 110 takes, written as `decompiled\speech\COMM\*.ogg`:
