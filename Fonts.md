@@ -74,6 +74,16 @@ mods\MyFont\A_MAINMENU_FONTSARCHIVE.ARC\mainmenu.font\atlas.png
 
 Then click **Install / uninstall mods**. The atlas is compressed into the original format (DXT3) automatically.
 
+**Change a font everywhere at once:** put the `.font` folder **directly into the mod**, without a bank folder:
+
+```
+mods\MyFont\mainmenu.font\font.txt
+mods\MyFont\mainmenu.font\atlas.png
+```
+
+It is applied to every bank that contains a font with that name. `mainmenu`, for example, is in 14 menu banks.
+The log shows `mainmenu.font: font rebuilt in 14 bank(s)`.
+
 ## Limits
 
 * At most **253 glyphs** per font (codes 0xFE and 0xFF are reserved).
