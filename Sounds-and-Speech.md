@@ -14,9 +14,12 @@ The music tracks are plain Ogg Vorbis files. Encode your track as `.ogg` (Audaci
 it like the track you replace:
 
 * `TITLE.OGG`: main menu
-* `ZONE1.OGG` … `ZONE4.OGG`, `ZONEx2/3/4.OGG`, `ZONExBA.OGG`, `ZONExR.OGG`: race music per zone
+* `ZONE1.OGG` … `ZONE4.OGG`, `ZONEx2/3/4.OGG`, `ZONExBA.OGG`: race music per zone
+* `ZONE1R.OGG` … `ZONE4R.OGG`: results screen
 
-Run `hwbt list <Data> | findstr OGG` to see all 25 tracks.
+[Unpack and Decompile](Unpack-and-Decompile) copies all 25 tracks to `decompiled\music\`, with an `index.txt`
+that says where each track plays. That list comes from the game's music index banks `MUSICARC`, `IGMUSICARC`
+and `RESULTSMUSIC`.
 
 Install the community patch V1/V2 as well: the retail game doesn't play some music correctly.
 

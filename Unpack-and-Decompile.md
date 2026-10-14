@@ -15,6 +15,7 @@ needs about 1 GB per data folder (`Data` and `lData`) and takes a few minutes.
     texts\TEXTxxxx.txt           text tables
     sounds\<BANK>\*.wav          sound effect banks
     speech\<BANK>\*.ogg          commentator speech, one file per take
+    music\*.OGG + index.txt      music tracks and where each one plays (menu / race / results)
     README.txt
 ```
 
@@ -26,8 +27,11 @@ needs about 1 GB per data folder (`Data` and `lData`) and takes a few minutes.
 | `texts\*.txt` | ✅ via `mods\X\TEXTxxxx.txt` |
 | `sounds\BANK\*.wav` | ✅ via `mods\X\BANK.HDR\` |
 | `speech\BANK\*.ogg` | ✅ via `mods\X\BANK.HDR\` |
+| `music\*.OGG` | ✅ put a track with the same name into `mods\X\` |
 | `entries\*.bin` | ❌ for research only. Replace the whole `.ARC` if you edited one with a hex editor |
 | `files\*` | ✅ any file can be replaced as a whole |
+
+Videos (`.WMV`) are not copied to `decompiled\`, because they are the same files as in the game's `videos\` folder.
 
 ## Command line
 
