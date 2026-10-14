@@ -1,0 +1,68 @@
+# Creating Mods
+
+## How a mod works
+
+A mod is a **folder** inside `mods\` with the same file names the game uses. You never edit the game archive
+by hand: the toolkit builds the changed files and patches the archive for you.
+
+```
+mods\
+  01_BlueCar\
+    16ANGELS_LOD0_GRA.ARC\
+      16AngelsBodyDA.png        <- texture
+  02_Texts\
+    TEXT0000.txt                <- English texts
+  03_Sounds\
+    16ANGELS_SND.HDR\
+      h3_4k_2.wav               <- engine sound              (next release)
+    COMM.HDR\
+      321GO.ogg                 <- commentator "3, 2, 1, GO" (next release)
+  04_Music\
+    TITLE.OGG                   <- menu music
+  _disabled\                    <- ignored (starts with "_")
+```
+
+| Put this in the mod folder | What happens |
+|---|---|
+| `NAME.EXT`, any file from the archive (`TITLE.OGG`, `CAR.ARC`, `…`) | the file is replaced as a whole |
+| `TEXTxxxx.txt` | compiled into `TEXTxxxx.LDA`, see [Texts](Texts) |
+| folder `NAME.ARC\` with `.png` / `.tga` / `.dds` | the textures are put into the original bank, see [Textures](Textures) |
+| folder `NAME.HDR\` with `.wav` | the sound bank is rebuilt **(next release)** |
+| folder `NAME.HDR\` with `.ogg` | the speech bank is rebuilt **(next release)** |
+
+**Always use the names that [Unpack and Decompile](Unpack-and-Decompile) produces.** A file whose name the game
+doesn't know is skipped, with a message in the log.
+
+## Workflow
+
+1. **Unpack & decompile…** the game into a working folder.
+2. Copy only the files you want to change into `mods\YourMod\`, keeping their names.
+3. Edit them (image editor, text editor, audio editor).
+4. In the toolkit, tick the mods you want and click **Install mods**.
+5. Start the game and test.
+6. Click **Restore original** at any time to get the untouched game back.
+
+## What "Install mods" does
+
+1. Before the first installation it saves `CDFILES.DAT` as `CDFILES.DAT.hwbt_backup` and records the archive size.
+2. **Every installation starts from the original state**, so you can re-install as often as you like and the
+   archive doesn't keep growing.
+3. It builds the changed files: compiles texts, compresses textures into the original bank, rebuilds sound banks.
+4. It **appends** them to the end of `ARCHIVE0.AR` and points `CDFILES.DAT` to the new copies. The original data
+   stays where it was.
+5. It applies the same to `Data\` (high detail) and `lData\` (low detail).
+
+**Restore original** cuts the appended data off and restores the index. The game is then byte-for-byte identical
+to the original.
+
+## Several mods
+
+The mod list in the window shows every folder in `mods\`. Ticked mods are installed. If two mods change the same
+file, **the one lower in the list (alphabetically later) wins**. Name folders `01_…`, `02_…` to control the
+order.
+
+## Sharing a mod
+
+Zip your mod folder and share it. Other people unzip it into their `mods\` and click **Install mods**.
+Only share **your own work**: don't redistribute full game files, and don't redistribute the community patches
+(link to the [official website](https://hot-wheels-beat-that-revival.com/) instead).
