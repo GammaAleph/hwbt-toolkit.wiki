@@ -33,8 +33,11 @@ decompiled\sounds\16ANGELS_SND\h3_4k_2.wav
 decompiled\sounds\16ANGELS_SND\h3_5k_3.wav
 ```
 
+The **Sounds HDR → WAV/OGG…** button does the same for the banks you select (sound and speech), writing them into
+`<BANK>.HDR\` folders that can be copied into a mod as they are.
+
 To replace a sound, create `mods\MyMod\16ANGELS_SND.HDR\` and put the new `.wav` there **with the same name**.
-On **Install mods** the toolkit rebuilds `16ANGELS_SND.HDR` and `16ANGELS_SND.RAW`.
+On **Install / uninstall mods** the toolkit rebuilds `16ANGELS_SND.HDR` and `16ANGELS_SND.RAW`.
 
 * Use **PCM WAV**. 8/16/24/32-bit and float are converted to 16-bit.
 * Stereo is mixed down to mono when the original is mono.

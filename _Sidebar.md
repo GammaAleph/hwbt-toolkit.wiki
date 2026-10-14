@@ -5,6 +5,7 @@
 * [Creating Mods](Creating-Mods)
 * [**Do and Don't**](Do-and-Dont)
 * [Textures](Textures)
+* [Fonts](Fonts)
 * [Texts](Texts)
 * [Sounds and Speech](Sounds-and-Speech)
 * [Unpack and Decompile](Unpack-and-Decompile)

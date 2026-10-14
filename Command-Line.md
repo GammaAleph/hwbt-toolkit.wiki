@@ -36,6 +36,13 @@ every command.
 | `hwbt tex-export <file.ARC or folder> <out> [image\|png\|dds]` | export textures (`image` keeps `.tga`/`.png` as originally named) |
 | `hwbt tex-import <file.ARC> <imgDir> [out.ARC]` | import `.png`/`.tga`/`.dds` |
 
+## Fonts
+
+| Command | Description |
+|---|---|
+| `hwbt font-export <file.ARC> <out> [--dds]` | fonts → `<name>.font\` (`font.txt` + `atlas.png`) |
+| `hwbt font-import <file.ARC> <dir> [out.ARC]` | `<name>.font\` folders under `dir` → fonts in the bank |
+
 ## Sounds
 
 | Command | Description |

@@ -29,20 +29,21 @@ mods\
 | folder `NAME.ARC\` with `.png` / `.tga` / `.dds` | the textures are put into the original bank, see [Textures](Textures) |
 | folder `NAME.HDR\` with `.wav` | the sound bank is rebuilt |
 | folder `NAME.HDR\` with `.ogg` | the speech bank is rebuilt |
+| folder `NAME.ARC\FONT.font\` with `font.txt` / `atlas.png` | the font is rebuilt, see [Fonts](Fonts) |
 
 **Always use the names that [Unpack and Decompile](Unpack-and-Decompile) produces.** A file whose name the game
 doesn't know is skipped, with a message in the log.
 
 ## Workflow
 
-1. **Unpack & decompile…** the game into a working folder.
+1. **Unpack and decompile…** the game into a working folder.
 2. Copy only the files you want to change into `mods\YourMod\`, keeping their names.
 3. Edit them (image editor, text editor, audio editor).
-4. In the toolkit, tick the mods you want and click **Install mods**.
+4. In the toolkit, tick the mods you want and click **Install / uninstall mods**.
 5. Start the game and test.
 6. Click **Restore original** at any time to get the untouched game back.
 
-## What "Install mods" does
+## What "Install / uninstall mods" does
 
 1. Before the first installation it saves `CDFILES.DAT` as `CDFILES.DAT.hwbt_backup` and records the archive size.
 2. **Every installation starts from the original state**, so you can re-install as often as you like and the
@@ -63,6 +64,6 @@ order.
 
 ## Sharing a mod
 
-Zip your mod folder and share it. Other people unzip it into their `mods\` and click **Install mods**.
+Zip your mod folder and share it. Other people unzip it into their `mods\` and click **Install / uninstall mods**.
 Only share **your own work**: don't redistribute full game files, and don't redistribute the community patches
 (link to the [official website](https://hot-wheels-beat-that-revival.com/) instead).

@@ -5,7 +5,7 @@ the game archives, converts textures, texts and sounds, and installs mods with o
 
 > 🇷🇺 Русская версия руководства: **[Руководство на русском](Russian-Guide)**
 
-> ℹ️ These pages describe **v1.1.1**.
+> ℹ️ These pages describe **v1.2**.
 
 ## ❤️ Support the original authors
 
@@ -23,6 +23,7 @@ the game archives, converts textures, texts and sounds, and installs mods with o
 | [Creating Mods](Creating-Mods) | mod folders and the install/restore workflow |
 | [**Do and Don't**](Do-and-Dont) | **what is safe, what breaks the game, and what is untested** |
 | [Textures](Textures) | PNG/TGA/DDS, formats, mip-maps, high-resolution limits |
+| [Fonts](Fonts) | menu and HUD fonts: atlas, glyph table, spacing, new characters |
 | [Texts](Texts) | editing the in-game texts (`TEXTxxxx.LDA`) |
 | [Sounds and Speech](Sounds-and-Speech) | sound effects (`.HDR/.RAW`), commentary (`.HDR/.SPD`), music (`.OGG`) |
 | [Unpack and Decompile](Unpack-and-Decompile) | getting every game file in a readable form |
@@ -35,6 +36,6 @@ the game archives, converts textures, texts and sounds, and installs mods with o
 
 1. Download `HWBT-Toolkit-vX.Y.zip` from [Releases](https://github.com/GammaAleph/hwbt-toolkit/releases), unzip it
    and run `hwbt.exe`.
-2. Click **Unpack & decompile…** to see what you can change.
+2. Click **Unpack and decompile…** to see what you can change.
 3. Create `mods\MyMod\` and put your changed files there (see [Creating Mods](Creating-Mods)).
-4. Click **Install mods**, play, and click **Restore original** to undo.
+4. Click **Install / uninstall mods**, play, and click **Restore original** to undo.

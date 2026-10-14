@@ -14,7 +14,7 @@ All interface texts are stored in **`TEXTxxyy.LDA`** files:
 2. Open `TEXT0000.txt` in a text editor that supports UTF-8 (Notepad, Notepad++, VS Code).
 3. Change the lines and save.
 4. Put the `.txt` into your mod folder: `mods\MyTexts\TEXT0000.txt`.
-5. **Install mods**.
+5. **Install / uninstall mods**.
 
 ## File structure
 

@@ -2,7 +2,7 @@
 
 **Unpack archive…** extracts the 2,141 files of the game archive as they are.
 
-**Unpack & decompile…** also unpacks what is inside those files into readable formats. This
+**Unpack and decompile…** also unpacks what is inside those files into readable formats. This
 needs about 1 GB per data folder (`Data` and `lData`) and takes a few minutes.
 
 ```

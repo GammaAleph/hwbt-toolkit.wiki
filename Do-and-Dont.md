@@ -8,7 +8,7 @@ A quick list of what is safe, what is risky, and what will break the game.
   rollback, but a full copy protects against everything else.
 * **Close the game** before installing or restoring mods.
 * **Put only the files you changed** into a mod folder, never the whole unpacked game.
-* **Keep the original file names** exactly as **Unpack & decompile** writes them.
+* **Keep the original file names** exactly as **Unpack and decompile** writes them.
 * **Keep the number of lines** in `TEXTxxxx.txt` files, and keep the codes `#s1`, `#*1`, … in the strings.
 * **Keep texture proportions** (a 1024×512 texture can become 2048×1024, but not 1024×1024).
 * **Save edited textures as PNG or TGA.** The toolkit compresses them back into the original format with the
