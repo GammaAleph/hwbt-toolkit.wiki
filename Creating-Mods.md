@@ -56,20 +56,44 @@ doesn't know is skipped, with a message in the log.
 **Restore original** cuts the appended data off and restores the index. The game is then byte-for-byte identical
 to the original.
 
+## The mod template (decompile layout)
+
+The toolkit keeps an empty **`mods\_template\`** (the leading `_` means it is never installed). Copy it, rename
+the copy, and put your changed files into it. It is laid out exactly like the output of **Unpack and decompile**:
+
+```
+mods\MyMod\
+  Data\                                    <- high detail
+    arc\<BANK.ARC>\textures\<name>.png     textures (.png / .tga / .dds)
+    arc\<BANK.ARC>\fonts\<name>.font\      fonts
+    texts\TEXTxxyy.txt                     texts
+    sounds\<BANK>\<name>.wav               sound effects
+    speech\<BANK>\<name>.ogg               commentator
+    music\<TRACK>.OGG                      music
+    files\<NAME>                           any archive file, replaced as a whole
+  lData\                                   <- low detail, same layout
+  <anything outside Data\ and lData\>      <- installed into both
+```
+
+So you can copy straight from the decompile output, even **whole folders**. Files identical to the game are
+detected and skipped, and only what you edited is installed.
+
 ## Data and lData
 
-The game keeps two copies of its data: `Data\` (high detail) and `lData\` (low detail). A mod goes into **both**.
-Many low-detail **banks contain different textures**. For example, `lData\BRUTALISTIC_LOD0_GRA.ARC` has
-`Brutalistic-body-D`, while the `Data` version has `Brutalistic-body-DA`. Give such files their own part:
+The game keeps two copies of its data: `Data\` (high detail) and `lData\` (low detail). A full comparison of the
+PC release shows what differs:
 
-```
-mods\MyCar\BRUTALISTIC_LOD0_GRA.ARC\Brutalistic-body-DA.png        <- both (only Data has this one)
-mods\MyCar\lData\BRUTALISTIC_LOD0_GRA.ARC\Brutalistic-body-D.png   <- only lData
-mods\MyCar\Data\...                                                <- only Data
-```
+| Files | Data vs lData |
+|---|---|
+| 288 of 1820 `.ARC` banks | **different**: low-detail models and textures with other names, sizes and formats |
+| 17 zone sound banks (`ZONE*.HDR/.RAW`) | **different**: other sounds and sample rates |
+| music `.OGG`, commentary `.SPD` | the same audio (only the Ogg container serials differ) |
+| texts, shaders, videos, car engine sounds | identical |
 
-Take the `lData` versions from the `lData\` output of **Unpack and decompile**. When images don't match a bank,
-the log lists the textures the bank really has.
+For example, `lData\BRUTALISTIC_LOD0_GRA.ARC` has `Brutalistic-body-D`, while `Data` has `Brutalistic-body-DA`.
+So textures, models and zone sounds need their own `lData\` version (take it from the `lData\` decompile
+output); texts and music can go into the mod folder itself. When images don't match a bank, the log lists the
+textures the bank really has.
 
 ## Several mods
 
