@@ -56,6 +56,21 @@ doesn't know is skipped, with a message in the log.
 **Restore original** cuts the appended data off and restores the index. The game is then byte-for-byte identical
 to the original.
 
+## Data and lData
+
+The game keeps two copies of its data: `Data\` (high detail) and `lData\` (low detail). A mod goes into **both**.
+Many low-detail **banks contain different textures**. For example, `lData\BRUTALISTIC_LOD0_GRA.ARC` has
+`Brutalistic-body-D`, while the `Data` version has `Brutalistic-body-DA`. Give such files their own part:
+
+```
+mods\MyCar\BRUTALISTIC_LOD0_GRA.ARC\Brutalistic-body-DA.png        <- both (only Data has this one)
+mods\MyCar\lData\BRUTALISTIC_LOD0_GRA.ARC\Brutalistic-body-D.png   <- only lData
+mods\MyCar\Data\...                                                <- only Data
+```
+
+Take the `lData` versions from the `lData\` output of **Unpack and decompile**. When images don't match a bank,
+the log lists the textures the bank really has.
+
 ## Several mods
 
 The mod list in the window shows every folder in `mods\`. Ticked mods are installed. If two mods change the same

@@ -5,7 +5,7 @@ the game archives, converts textures, texts and sounds, and installs mods with o
 
 > 🇷🇺 Русская версия руководства: **[Руководство на русском](Russian-Guide)**
 
-> ℹ️ These pages describe **v1.2.2**.
+> ℹ️ These pages describe **v1.2.3**.
 
 ## ❤️ Support the original authors
 

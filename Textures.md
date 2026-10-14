@@ -29,6 +29,10 @@ size, format and mip-map count, for example:
    left untouched, and `index.txt` / `entries\` are ignored.
 4. Click **Install / uninstall mods**.
 
+> **Low detail (`lData`)**: many `lData` banks have different textures than `Data` (other names, other
+> formats). Put the `lData` versions into `mods\MyMod\lData\<BANK.ARC>\`. See
+> [Creating Mods: Data and lData](Creating-Mods#data-and-ldata).
+
 ## PNG, TGA or DDS?
 
 | You give | The toolkit stores |
