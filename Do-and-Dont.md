@@ -28,6 +28,7 @@ A quick list of what is safe, what is risky, and what will break the game.
 * **Don't delete `CDFILES.DAT.hwbt_backup` / `hwbt_backup.txt`** while mods are installed: they are the only way
   back to the original.
 * **Don't copy the game folder over itself, or "repair" it, while mods are installed.** Restore first.
+* **Don't make font atlases bigger than 1.5× the original**: a 2× atlas crashes the game (1.5× works).
 * **Don't make textures bigger than 16 MB** (for example DXT3 8192×4096 or uncompressed 4096×2048). The bank format
   can't hold them, and the toolkit refuses.
 * **Don't upscale every texture to 4K.** The game is a 32-bit program limited to 2 GB of memory.

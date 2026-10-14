@@ -56,7 +56,7 @@ Glyph 0 (code `0x01`) is the box the game draws for characters that have no glyp
 
 * **Restyle the font**: edit `atlas.png` (colours, outline, shapes) and keep the layout. Delete `font.txt` from
   the mod folder if you don't change the metrics.
-* **Sharper font**: upscale `atlas.png` 2× and redraw the characters. Keep `atlassize` as it is and the coordinates
+* **Sharper font**: upscale `atlas.png` **up to 1.5×** (2× crashes the game) and redraw the characters. Keep `atlassize` as it is and the coordinates
   are scaled automatically.
 * **Wider or tighter spacing**: change `advance` values or `kern` lines. You can delete `atlas.png` from the mod
   folder to keep the original picture.
@@ -65,27 +65,26 @@ Glyph 0 (code `0x01`) is the box the game draws for characters that have no glyp
 
 ## Installing
 
-Put the folder into your mod **inside a folder named like the bank**:
+Start from `mods\_template\` (copy and rename it). Fonts live **inside the bank folder**, exactly as
+*Unpack and decompile* writes them:
 
 ```
-mods\MyFont\A_MAINMENU_FONTSARCHIVE.ARC\mainmenu.font\font.txt
-mods\MyFont\A_MAINMENU_FONTSARCHIVE.ARC\mainmenu.font\atlas.png
+mods\MyFont\Data\arc\A_MAINMENU_FONTSARCHIVE.ARC\fonts\mainmenu.font\font.txt
+mods\MyFont\Data\arc\A_MAINMENU_FONTSARCHIVE.ARC\fonts\mainmenu.font\atlas.png
+mods\MyFont\lData\arc\A_MAINMENU_FONTSARCHIVE.ARC\fonts\mainmenu.font\...     (low detail, if you need it)
 ```
 
-Then click **Install / uninstall mods**. The atlas is compressed into the original format (DXT3) automatically.
+Then click **Install / uninstall mods**. The atlas is compressed into the original format (DXT3) automatically. An
+`atlas.png` you didn't change keeps the original texture.
 
-**Change a font everywhere at once:** put the `.font` folder **directly into the mod**, without a bank folder:
-
-```
-mods\MyFont\mainmenu.font\font.txt
-mods\MyFont\mainmenu.font\atlas.png
-```
-
-It is applied to every bank that contains a font with that name. `mainmenu`, for example, is in 14 menu banks.
-The log shows `mainmenu.font: font rebuilt in 14 bank(s)`.
+**Change a font everywhere at once:** put the `.font` folder into the mod **without a bank folder** above it, for
+example `mods\MyFont\Data\mainmenu.font\`. It is applied to every bank that contains a font with that name.
+`mainmenu`, for example, is in 14 menu banks, and the log shows `mainmenu.font: font rebuilt in 14 bank(s)`.
 
 ## Limits
 
+* ⚠️ **Atlas size: at most 1.5× the original.** Tested in-game: a **1.5×** atlas works, but a **2×** atlas **crashes
+  the game**. For example, `mainmenu` is 2048×1024, so stay at or below 3072×1536. The toolkit warns when an atlas is
+  larger than 1.5×. If you upscale, keep `atlassize` as it is so the coordinates are scaled for you.
 * At most **253 glyphs** per font (codes 0xFE and 0xFF are reserved).
-* The whole font must stay under **16 MB**: a 4096×2048 DXT3 atlas is about 8 MB, which is fine.
-* Fonts have **not been tested in-game** yet. Please report your results.
+* The whole font must stay under **16 MB**.
