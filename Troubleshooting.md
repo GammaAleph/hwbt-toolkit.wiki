@@ -18,7 +18,14 @@ Close the game completely (check Task Manager) and try again.
 2. Install your mods one by one to find the one that causes it.
 3. Typical causes: very large textures (see [Textures](Textures#high-resolution-textures)), a changed number of
    lines in a text file, or a replaced file from a different game version.
-4. Please report it in [Issues](https://github.com/GammaAleph/hwbt-toolkit/issues), with the log text.
+4. Please report it in [Issues](https://github.com/GammaAleph/hwbt-toolkit/issues) and attach the log file (see below).
+
+### Saving the log to a file
+Tick **Save a log file when installing / uninstalling mods** (since v1.3.2). Every click on **Install / uninstall mods**
+or **Restore original** then writes everything the console at the bottom shows, until the job ends, to
+`logs\install-mods_<date>_<time>.log` (or `restore-original_…`) next to `hwbt.exe`. If that folder is read-only
+(for example inside `Program Files`), the log goes to `%APPDATA%\HWBT-Toolkit\logs\`. The file also lists the toolkit
+version, the game and mods folders and the checked mods, so it is the best thing to attach to a bug report.
 
 ### "an arcbank entry can hold at most 16 MB"
 The texture is too big. Make it smaller, or save it as DXT1 `.dds`.
