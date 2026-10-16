@@ -16,9 +16,10 @@ every command.
 | `hwbt decompile <unpacked> <out> [--dds] [--png]` | decompile an unpacked folder |
 | `hwbt pack <Data> <modDir> <out>` | build a **new** `CDFILES.DAT` + `ARCHIVE0.AR` with a mod |
 | `hwbt patch <Data> <modDir> [modDir2…]` | patch in place (with backup; re-running re-applies) |
+| `hwbt repack <Data> <modDir> [modDir2…]` | rebuild in place without the replaced files, original kept as `ARCHIVE0.AR.hwbt_original` (⚠️ [Experimental](Experimental)) |
 | `hwbt restore <Data>` | restore the original (keeps the backup) |
 | `hwbt uninstall <Data>` | restore and delete the backup |
-| `hwbt install-mods <GameDir> <modsRoot>` | install every sub-folder of `modsRoot` into `Data` and `lData` |
+| `hwbt install-mods <GameDir> <modsRoot> [--rebuild]` | install every sub-folder of `modsRoot` into `Data` and `lData` (`--rebuild`: rebuild the archives, see above) |
 | `hwbt uninstall-mods <GameDir>` | restore both archives |
 
 ## Texts
@@ -35,6 +36,12 @@ every command.
 | `hwbt arc-list <file.ARC>` | list the entries of a bank |
 | `hwbt tex-export <file.ARC or folder> <out> [image\|png\|dds]` | export textures (`image` keeps `.tga`/`.png` as originally named) |
 | `hwbt tex-import <file.ARC> <imgDir> [out.ARC]` | import `.png`/`.tga`/`.dds` |
+
+## 3D models
+
+| Command | Description |
+|---|---|
+| `hwbt model-export <file.ARC or folder> <out> [--png]` | models → `<out>\<BANK.ARC>\<BANK>.obj` + `.mtl` + textures (export only) |
 
 ## Fonts
 
